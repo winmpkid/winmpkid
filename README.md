@@ -1,4 +1,4 @@
-# Hi, I'm Jiaqi Yu (余嘉祺) 👋
+# Hi, I'm Jiaqi Yu  👋
 
 I'm interested in **Computer Vision, Machine Learning, and Data Science**.
 
